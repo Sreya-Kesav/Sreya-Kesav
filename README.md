@@ -1,6 +1,6 @@
 # Hi, I'm Sreya Reddy K 👋
 
-### Cloud & DevOps Engineer | AWS | Docker | Terraform | CI/CD | Monitoring
+### Data Engineer | AWS | Azure | SQL | PowerBI
 
 Building cloud infrastructure, containerized applications, and automated deployment pipelines through hands-on projects. Transitioning into Cloud & DevOps with a foundation in AWS, Data Engineering, SQL, and cloud technologies.
 
@@ -11,23 +11,16 @@ Building cloud infrastructure, containerized applications, and automated deploym
 ## 🛠️ Technical Skills
 
 **Cloud & Infrastructure**
-- AWS (IAM, S3, EC2, Glue, Athena, CloudWatch)
-- Infrastructure as Code – Terraform
+- AWS (IAM, S3, EC2, Glue, Athena)
+- AZURE (ADLS Gen2, Synapse, RBAC, DataBricks, KeyVault)
 
 **DevOps & Automation**
 - Git & GitHub
-- Docker & Docker Compose
-- CI/CD – GitHub Actions, Jenkins
-
-**Monitoring & Observability**
-- Prometheus
-- Grafana
-- AWS CloudWatch
-
-**Programming & Scripting**
+  
+**Programming**
 - Python
 - SQL
-- Node.js
+
 
 **Data & Analytics**
 - Microsoft Power BI
@@ -38,30 +31,10 @@ Building cloud infrastructure, containerized applications, and automated deploym
 
 ---
 
-## 🚀 Currently Learning & Building
-
-- Containerizing Node.js applications using Docker.
-- Building automated CI/CD pipelines using GitHub Actions.
-- Provisioning AWS infrastructure using Terraform.
-- Deploying applications on AWS.
-- Implementing infrastructure monitoring using Prometheus and Grafana.
-- Exploring Jenkins and Kubernetes.
-
----
-
-## 📂 Featured Projects
-
-*Hands-on projects currently being developed and documented.*
-
-- **AWS DevOps Deployment Platform** – End-to-end Node.js application deployment using Docker, GitHub Actions, Terraform, and AWS.
-- **AWS Monitoring & Observability** – Infrastructure and application monitoring using Prometheus and Grafana.
-- **DevOps Projects** – Practical exercises covering Git, Docker, CI/CD, Infrastructure as Code, and troubleshooting.
-
----
 
 ## 🎯 What I'm Working Towards
 
-Building practical expertise in cloud infrastructure, deployment automation, CI/CD, containerization, and monitoring, with a focus on solving real-world infrastructure and application reliability challenges.
+Building practical expertise in data engineering, cloud-based data platforms, ETL/ELT pipeline development, data transformation, and workflow orchestration, with a focus on designing scalable, reliable data pipelines, ensuring data quality, and delivering meaningful insights through efficient data processing and analytics.
 
 ---
 
